@@ -21,7 +21,7 @@ The demo first demonstrated how the electrode board and PicoScope are used to ve
 - Hardware interfacing and validation
 
 
-## Readistim: Research Platform for Non-Invasive and Minimally Invasive Electrical–Acoustic Stimulation and Electrophysiological Recording
+## Readistim: Research Platform for Non-Invasive and Minimally Invasive Electrical–Acoustic Stimulation and Electrophysiological Recording {#readistim}
 _(Patrick Hinz, June 24th 2026, Visselhövede)_
 <br/>
 
@@ -53,7 +53,7 @@ _Funding was provided by the European Research Council (ERC): Rehabilitation and
 
 <br>
 
-## PAMEAS: A computational model framework of auditory nerve activity with acoustic and electric stimulation
+## PAMEAS: A computational model framework of auditory nerve activity with acoustic and electric stimulation {#pameas}
 _(Roman Stracke, Yixuan Zhang, June 24th 2026, Visselhövede)_
 <br/>
 
