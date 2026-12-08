@@ -1,7 +1,7 @@
 title: Workshops
 ---
 
-<!---
+<!--- Commented out -> create new subpage for DeepFS4
 ## DeepF120: Deep learning based sound coding strategy for cochlear implants
 _(Xavier Pérez Ruiz & Renata Vasilescu, October 30th 2026, Institut de Recerca Sant Pau, Barcelona, Spain)_
 <br/>
