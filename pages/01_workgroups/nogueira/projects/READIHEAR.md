@@ -168,6 +168,20 @@ The ground-breaking nature of the READIHEAR project is to investigate the fundam
 * Waldo Nogueira (2023): **ReadiHear: Rehabilitation and Diagnosis of Hearing Loss based on Electric Acoustic InteRaction**, AEDA 2023, Madrid, Spain.
 
 
+--- 
+### Demos
+#### [Readistim: Research Platform for Non-Invasive and Minimally Invasive Electrical–Acoustic Stimulation and Electrophysiological Recording](../transfer/workshops.md#readistim)
+_(Patrick Hinz, June 24th 2026, Visselhövede)_
+<br/>
+
+![Live Demo of the Readistim platform](../transfer/Readistim_workshop_24_06_26.png "Readistim Platform")
+
+#### [PAMEAS: A computational model framework of auditory nerve activity with acoustic and electric stimulation](../transfer/workshops.md#pameas)
+_(Roman Stracke, Yixuan Zhang, June 24th 2026, Visselhövede)_
+<br/>
+
+![Demonstration of the PAMEAS framework](../transfer/PAMEAS_workshop_24_06_26.png "PAMEAS Framework")
+
 ---
 ### Datasets and Access
 Any Dataset created within the READIHEAR project is listed below:
